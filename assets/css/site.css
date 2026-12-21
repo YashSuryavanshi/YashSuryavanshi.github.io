@@ -63,13 +63,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:
 .role b{color:var(--ink);font-weight:600}
 .status{display:inline-flex;align-items:center;gap:8px;font:500 14px/1 var(--mono);color:var(--soft);margin-top:22px}
 .status i{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 22%,transparent)}
-.hero svg{width:100%;height:auto;display:block}
+.art{width:100%;height:auto;display:block}
 @media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 
 /* focus areas */
 .areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 40px}
-.area{padding:20px 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 14px}
-.area svg{width:32px;height:32px;grid-row:span 3;color:var(--acc)}
+.area{padding:20px 0 20px 56px;border-top:1px solid var(--rule);position:relative}
+.area svg{position:absolute;left:0;top:20px;width:32px;height:32px;color:var(--acc)}
 .area p{margin:6px 0 10px;color:var(--soft);font-size:15.5px}
 .area .tags span{background:transparent;border:1px solid var(--rule)}
 
