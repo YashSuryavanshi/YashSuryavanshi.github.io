@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<header class="bar">
+  <a class="name" href="{{ '/' | relative_url }}">{{ site.author }}</a>
+  <nav aria-label="Site">
+    <a href="{{ '/#experience' | relative_url }}">Experience</a>
+    <a href="{{ '/#projects' | relative_url }}">Projects</a>
+    <a href="{{ '/writing/' | relative_url }}"{% if page.url contains '/writing/' %} aria-current="page"{% endif %}>Writing</a>
+    <a href="{{ '/Yash_Suryavanshi.pdf' | relative_url }}">Résumé</a>
+  </nav>
+</header>
+<main id="main" class="page">
+{{ content }}
+</main>
+<footer class="foot">
+  <span>© {{ site.time | date: '%Y' }} {{ site.author }}</span>
+  <span>
+    <a href="https://github.com/{{ site.github_username }}">GitHub</a>
+    <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}">LinkedIn</a>
+    <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+  </span>
+</footer>

@@ -1,240 +1,166 @@
 ---
 layout: default
 ---
-<header class="band panel hero" id="top">
-  <div class="wrap">
-    <div>
-      <h1>Yash Suryavanshi</h1>
-      <p class="role"><b>AI/ML engineer</b> at Visio Apps (Louie Voice)</p>
-      <p>I build voice assistants on multimodal LLMs that turn what a customer says into a structured action, and I build the software that serves them in production. Most of my work happens where models meet systems: GPU throughput, batching, fine-tuning, caching, security and the data pipelines underneath.</p>
-      <p>IIT Kanpur graduate, with a minor in machine learning.</p>
-      <div class="btns">
-        <a class="btn primary" href="#contact">Get in touch</a>
-        <a class="btn" href="https://github.com/YashSuryavanshi"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/suryavanshiyash"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>LinkedIn</a>
-        <a class="btn" href="/Yash_Suryavanshi.pdf">Resume (PDF)</a>
-      </div>
+{% capture ext %}<svg class="ext" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4"/></svg>{% endcapture %}
+<div class="home">
+
+  <header class="side">
+    <h1><a href="{{ '/' | relative_url }}">Yash Suryavanshi</a></h1>
+    <p class="role">AI/ML Engineer at Visio Apps</p>
+    <p class="tagline">I build voice assistants on multimodal LLMs, and the systems that serve them in production.</p>
+
+    <nav aria-label="Sections">
+      <ul class="toc">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#writing">Writing</a></li>
+      </ul>
+    </nav>
+
+    <div class="social">
+      <a href="https://github.com/YashSuryavanshi" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+      <a href="https://www.linkedin.com/in/suryavanshiyash" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
+      <a href="mailto:suryavanshiyash2001@gmail.com" aria-label="Email suryavanshiyash2001@gmail.com" title="suryavanshiyash2001@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></a>
+      <a href="{{ '/feed.xml' | relative_url }}" aria-label="RSS feed" title="RSS feed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 4a15 15 0 0 1 15 15M5 10a9 9 0 0 1 9 9"/><circle cx="6" cy="18" r="1.4" fill="currentColor"/></svg></a>
+      <a class="cv" href="{{ '/Yash_Suryavanshi.pdf' | relative_url }}">Résumé {{ ext }}</a>
     </div>
+  </header>
 
-    <svg class="art" viewBox="0 0 600 430" role="img" aria-label="Illustration: a spoken request becomes a waveform, passes through a multimodal LLM served on vLLM, and comes out as a structured JSON action with two steps.">
-      <defs>
-        <linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a33"/><stop offset="1" stop-color="#c23c00"/></linearGradient>
-        <linearGradient id="flow" x1="0" x2="1"><stop offset="0" stop-color="var(--soft)" stop-opacity=".3"/><stop offset="1" stop-color="var(--acc)"/></linearGradient>
-      </defs>
-      <path d="M24 46 h232 a14 14 0 0 1 14 14 v46 a14 14 0 0 1 -14 14 h-178 l-22 20 v-20 h-32 a14 14 0 0 1 -14 -14 v-46 a14 14 0 0 1 14 -14z" fill="var(--card)" stroke="var(--rule)"/>
-      <text x="38" y="78" font-family="Geist,sans-serif" font-size="15" fill="var(--ink)">"Check my balance and</text>
-      <text x="38" y="100" font-family="Geist,sans-serif" font-size="15" fill="var(--ink)">pay 2,000 to Ramesh"</text>
+  <main id="main" class="content">
 
-      <g fill="var(--ink)" id="wave"></g>
-      <text x="24" y="312" font-family="Geist Mono,monospace" font-size="12.5" fill="var(--soft)">audio in</text>
+    <section id="about" class="about" aria-label="About">
+      <h2>About</h2>
+      <p>I'm an AI/ML engineer at <strong>Visio Apps</strong>, working on <strong>Louie Voice</strong>: a voice assistant that runs on a multimodal LLM and turns what a customer says into an action the app can carry out. It now runs inside an air-gapped client environment.</p>
+      <p>My work sits where models meet systems. On the model side that means LoRA fine-tuning, distillation and evaluation. On the systems side it means GPU throughput with vLLM, caching for speech synthesis, encrypted request paths, and the data pipelines underneath. Before this I was a data analyst at CIFDAQ, building storage and pipelines for high-frequency trading data.</p>
+      <p>I studied at <strong>IIT Kanpur</strong>, with a minor in machine learning. Outside work I build open-source projects on <a href="#projects">retrieval and uncertainty</a>, and I <a href="#writing">write</a> about what I learn.</p>
+    </section>
 
-      <path d="M172 226 H218" stroke="url(#flow)" stroke-width="3" fill="none"/>
-      <path d="M362 226 H402" stroke="var(--acc)" stroke-width="3" fill="none"/>
-      <path d="M398 219 l9 7 -9 7z" fill="var(--acc)"/>
+    <section id="experience" aria-label="Experience">
+      <h2>Experience</h2>
+      <ol class="list">
+        <li class="entry">
+          <div class="when">Apr 2026 — Now</div>
+          <div>
+            <h3>AI/ML Engineer · Visio Apps<span class="sub">Louie Voice · India</span></h3>
+            <ul>
+              <li>Built a voice assistant on a multimodal LLM that turns customer requests into structured actions, and deployed it in an air-gapped client environment after it passed an enterprise security review.</li>
+              <li>Raised serving throughput <strong>3× on average, up to 5×</strong>, by moving to vLLM, decoupling async FastAPI from the engine and batching requests. GPU utilisation rose from 50–60% to <strong>80–90%</strong> in prefill and from 8–10% to <strong>30–40%</strong> in decode.</li>
+              <li>Made batched text-to-speech <strong>over 100× faster on cached requests</strong> with a three-layer cache (in-memory, Redis, CDN) of sentence, name and number audio, stitched together on request.</li>
+              <li>Built the encrypted request path from app to servers (RSA, AES-GCM, key rotation) behind a self-hosted API gateway with load balancing, rate limiting and S3 request logging.</li>
+              <li>Fine-tuned the model with LoRA for long conversations and domain gaps, merging adapters into versioned production checkpoints, and used knowledge distillation to shrink a production audio model.</li>
+            </ul>
+            <ul class="chips" aria-label="Technologies"><li>vLLM</li><li>PyTorch</li><li>LoRA</li><li>FastAPI</li><li>Redis</li><li>Docker</li><li>AWS S3</li></ul>
+          </div>
+        </li>
+        <li class="entry">
+          <div class="when">Jul 2025 — Mar 2026</div>
+          <div>
+            <h3>Data Analyst · CIFDAQ<span class="sub">Blockchain Ecosystem India · Mumbai</span></h3>
+            <ul>
+              <li>Built and ran a Snowflake database for Binance trading data with <strong>89% compression</strong> (670 GB to 72 GB), which made model training 80–90% faster.</li>
+              <li>Benchmarked four databases and chose ClickHouse for its columnar storage: <strong>8.5× faster ingestion and 25× faster queries</strong> on high-frequency trading data.</li>
+              <li>Built a daily pipeline from Binance trade data to S3 and into Snowflake, and kept production pipelines at <strong>99.9% uptime</strong> with Grafana and Prometheus.</li>
+            </ul>
+            <ul class="chips" aria-label="Technologies"><li>Snowflake</li><li>ClickHouse</li><li>Python</li><li>SQL</li><li>AWS S3</li><li>Grafana</li><li>Prometheus</li></ul>
+          </div>
+        </li>
+        <li class="entry">
+          <div class="when">2021 — 2025</div>
+          <div>
+            <h3>B.Tech · IIT Kanpur<span class="sub">Biological Sciences and Bioengineering, Minor in Machine Learning</span></h3>
+            <p>Graduated with a CPI of <strong>8.51 / 10</strong>.</p>
+          </div>
+        </li>
+      </ol>
+      <a class="more" href="{{ '/Yash_Suryavanshi.pdf' | relative_url }}">View full résumé {{ ext }}</a>
+    </section>
 
-      <ellipse cx="290" cy="324" rx="84" ry="10" fill="#000" opacity=".14"/>
-      <g fill="var(--soft)" opacity=".75" id="pins"></g>
-      <rect x="218" y="154" width="144" height="144" rx="12" fill="#0b0b0c"/>
-      <path d="M230 154 h120 a12 12 0 0 1 12 12 v6 h-144 v-6 a12 12 0 0 1 12 -12z" fill="#fff" opacity=".09"/>
-      <rect x="244" y="180" width="92" height="92" rx="5" fill="url(#die)"/>
-      <path d="M244 203 h92 M244 226 h92 M244 249 h92 M267 180 v92 M290 180 v92 M313 180 v92" stroke="#fff" stroke-opacity=".25"/>
-      <rect x="244" y="180" width="92" height="3" fill="#fff" opacity=".4"/>
-      <text x="290" y="342" text-anchor="middle" font-family="Geist,sans-serif" font-size="13.5" font-weight="600" fill="var(--ink)">multimodal LLM</text>
-      <text x="290" y="360" text-anchor="middle" font-family="Geist Mono,monospace" font-size="12.5" fill="var(--soft)">vLLM · batched</text>
+    <section id="projects" aria-label="Projects">
+      <h2>Projects</h2>
+      <ol class="list">
+        <li class="entry">
+          <svg class="thumb" viewBox="0 0 132 84" role="img" aria-label="Bar chart: retrieval MRR for dense, BM25, hybrid, and hybrid with reranking; reranking is highest.">
+            <g fill="var(--rule)"><rect x="14" y="14" width="88" height="9" rx="2"/><rect x="14" y="29" width="67" height="9" rx="2"/><rect x="14" y="44" width="85" height="9" rx="2"/></g>
+            <rect x="14" y="59" width="93" height="9" rx="2" fill="var(--acc)"/>
+            <text x="110" y="67" font-size="9" font-family="Inter,sans-serif" font-weight="600" fill="var(--acc)">.91</text>
+          </svg>
+          <div>
+            <h3><a href="https://github.com/YashSuryavanshi/docs-rag-assistant">Technical documentation RAG assistant {{ ext }}</a></h3>
+            <p>Answers questions over the vLLM docs with citations. Dense and BM25 retrieval are merged with reciprocal rank fusion, then a cross-encoder reranks the results. It re-indexes only changed files, and a CI quality gate fails the build if retrieval metrics drop.</p>
+            <span class="result">MRR <b>0.86 → 0.91</b> and precision <b>0.81 → 0.86</b> over dense-only search, on 36 labelled questions</span>
+            <ul class="chips" aria-label="Technologies"><li>Qdrant</li><li>BM25</li><li>Cross-encoder</li><li>FastAPI</li><li>Kubernetes</li></ul>
+          </div>
+        </li>
+        <li class="entry">
+          <svg class="thumb" viewBox="0 0 132 84" role="img" aria-label="Belief interval diagram: a decided case with a narrow interval and an abstained case with a wide one.">
+            <line x1="14" y1="28" x2="118" y2="28" stroke="var(--rule)" stroke-width="2"/>
+            <line x1="108" y1="28" x2="114" y2="28" stroke="var(--acc)" stroke-width="6" stroke-linecap="round"/>
+            <line x1="14" y1="58" x2="118" y2="58" stroke="var(--rule)" stroke-width="2"/>
+            <line x1="50" y1="58" x2="102" y2="58" stroke="var(--faint)" stroke-width="6" stroke-linecap="round"/>
+            <text x="14" y="18" font-size="8.5" font-family="Inter,sans-serif" fill="var(--faint)">decide</text>
+            <text x="14" y="48" font-size="8.5" font-family="Inter,sans-serif" fill="var(--faint)">abstain</text>
+            <line x1="76" y1="22" x2="76" y2="66" stroke="var(--faint)" stroke-dasharray="2 2"/>
+          </svg>
+          <div>
+            <h3><a href="https://github.com/YashSuryavanshi/evidence-fusion">EvidenceFusion: multimodal decision engine {{ ext }}</a></h3>
+            <p>Combines vision, audio and text evidence with Dempster–Shafer theory, weighting each source by its reliability in context. It detects conflict between sources and abstains when the evidence is too weak. An LLM may phrase the explanation, but must pass a grounding check and can't change the decision.</p>
+            <span class="result">Calibration error <b>0.14 → 0.04</b> against score averaging; <b>93%</b> accuracy on the cases it decided (57% coverage)</span>
+            <ul class="chips" aria-label="Technologies"><li>Python</li><li>Dempster–Shafer</li><li>FastAPI</li><li>Docker</li><li>Prometheus</li></ul>
+          </div>
+        </li>
+      </ol>
+      <ul class="small" aria-label="Coursework">
+        <li><a href="https://github.com/YashSuryavanshi/MachineLearning-CS771-">Machine learning (CS771) {{ ext }}</a><span>IIT Kanpur coursework</span></li>
+        <li><a href="https://github.com/YashSuryavanshi/ComputationalGenomics-CS690-">Computational genomics (CS690) {{ ext }}</a><span>IIT Kanpur coursework</span></li>
+        <li><a href="https://github.com/YashSuryavanshi/HumanEmotionsDetection-Deep-Learning-">Human emotion detection {{ ext }}</a><span>Deep learning</span></li>
+      </ul>
+      <a class="more" href="https://github.com/YashSuryavanshi?tab=repositories">All repositories on GitHub {{ ext }}</a>
+    </section>
 
-      <rect x="419" y="139" width="172" height="196" rx="10" fill="#000" opacity=".12"/>
-      <rect x="414" y="132" width="172" height="196" rx="10" fill="#0b0b0c"/>
-      <circle cx="430" cy="148" r="4" fill="#ff4f00"/><circle cx="443" cy="148" r="4" fill="#55585e"/><circle cx="456" cy="148" r="4" fill="#55585e"/>
-      <g font-family="Geist Mono,Consolas,monospace" font-size="12.5" fill="#ececee">
-        <text x="426" y="180">{ "steps": [</text>
-        <text x="436" y="200">{ "intent":</text>
-        <text x="448" y="218" fill="#a8d38b">"check_balance" },</text>
-        <text x="436" y="240">{ "intent":</text>
-        <text x="448" y="258" fill="#a8d38b">"transfer",</text>
-        <text x="448" y="276">"amount": <tspan fill="#ff8a50">2000</tspan>,</text>
-        <text x="448" y="294">"payee": <tspan fill="#a8d38b">"Ramesh"</tspan> }</text>
-        <text x="426" y="314">] }</text>
-      </g>
-      <text x="414" y="358" font-family="Geist,sans-serif" font-size="13.5" font-weight="600" fill="var(--ink)">structured action</text>
-      <text x="414" y="376" font-family="Geist Mono,monospace" font-size="12.5" fill="var(--soft)">JSON the app can run</text>
-    </svg>
-  </div>
-</header>
+    <section id="writing" aria-label="Writing">
+      <h2>Writing</h2>
+      {% if site.posts.size > 0 %}
+      <ul class="posts">
+        {% for post in site.posts limit:5 %}
+        <li><a href="{{ post.url | relative_url }}">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %Y' }}</time>
+          <span class="t">{{ post.title }}</span>
+          <span class="rt">{{ post.content | number_of_words | divided_by: 220 | plus: 1 }} min</span>
+        </a></li>
+        {% endfor %}
+      </ul>
+      <a class="more" href="{{ '/writing/' | relative_url }}">All writing →</a>
+      {% else %}
+      <p class="empty">Articles on LLM serving, speech and evaluation are coming soon. Follow the <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a> to get them.</p>
+      {% endif %}
+    </section>
 
-<section class="band" id="focus">
-  <div class="wrap">
-    <h2>What I work on</h2>
-    <p class="lead">The tools I use day to day, grouped by the problems they solve.</p>
-    <div class="areas" id="areas"></div>
-  </div>
-</section>
+    <section id="skills" aria-label="Skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>LLMs and speech</dt><dd>vLLM, Hugging Face Transformers, LoRA fine-tuning, knowledge distillation, quantization, speculative decoding, RAG, Qdrant, AI agents, text-to-speech, voice cloning</dd>
+        <dt>ML</dt><dd>PyTorch, scikit-learn, pandas, NumPy, deep learning, NLP, computer vision</dd>
+        <dt>MLOps and infra</dt><dd>Docker, Kubernetes, GitHub Actions, FastAPI, Redis, Prometheus, Grafana, Linux, Git</dd>
+        <dt>Data and cloud</dt><dd>Snowflake, ClickHouse, AWS S3</dd>
+        <dt>Languages</dt><dd>Python, SQL, C/C++</dd>
+      </dl>
+    </section>
 
-<section class="band panel" id="work">
-  <div class="wrap">
-    <h2>Experience</h2>
-    <p class="lead">Production ML and data engineering, measured in throughput, cost and uptime.</p>
-
-    <article class="job">
-      <div>
-        <h3>Visio Apps (Louie Voice)</h3>
-        <div class="meta"><b>AI/ML Engineer</b><span class="mono">Apr 2026 – present</span> · India</div>
-      </div>
-      <div>
-        <div class="figs">
-          <div class="fig"><strong>3×</strong><span>average serving throughput, up to 5×, after moving to vLLM, decoupling async FastAPI from the engine and batching requests</span></div>
-          <div class="fig"><strong>80–90%</strong><span>GPU utilisation in prefill, up from 50–60%. In decode it rose from 8–10% to 30–40%, so each deployment needs fewer GPUs</span></div>
-          <div class="fig"><strong>100×</strong><span>text-to-speech throughput on cached requests, from a three-layer cache (in-memory, Redis, CDN) of sentence, name and number audio stitched together on request</span></div>
-        </div>
-        <ul>
-          <li>Built a voice assistant on a multimodal LLM that turns customer requests into structured actions, and deployed it in an air-gapped client environment after it passed an enterprise security review.</li>
-          <li>Built a secure request path from the client app to the servers, using RSA and AES-GCM encryption with key rotation, behind a self-hosted API gateway with load balancing, rate limiting and S3 request logging.</li>
-          <li>Fine-tuned the multimodal LLM with LoRA so it handles long conversations and understands the domain better, and merged the adapters into versioned production checkpoints.</li>
-          <li>Used knowledge distillation to shrink a production audio model so it runs faster without losing output quality.</li>
-        </ul>
-      </div>
-    </article>
-
-    <article class="job">
-      <div>
-        <h3>CIFDAQ Blockchain Ecosystem India</h3>
-        <div class="meta"><b>Data Analyst</b><span class="mono">Jul 2025 – Mar 2026</span> · Mumbai</div>
-      </div>
-      <div>
-        <div class="figs">
-          <div class="fig"><strong>89%</strong><span>compression of Binance trading data in Snowflake, from 670 GB to 72 GB, which made model training 80–90% faster</span></div>
-          <div class="fig"><strong>25×</strong><span>faster queries and 8.5× faster ingestion on high-frequency trading data with ClickHouse, which I chose after benchmarking four databases</span></div>
-          <div class="fig"><strong>99.9%</strong><span>uptime across production data pipelines, monitored in real time with Grafana and Prometheus</span></div>
-        </div>
-        <ul>
-          <li>Built and managed the Snowflake database for Binance trading data, used for querying and model training.</li>
-          <li>Built a daily pipeline that moves Binance trade data to S3 and then into Snowflake for trading research.</li>
-        </ul>
-      </div>
-    </article>
-  </div>
-</section>
-
-<section class="band" id="projects">
-  <div class="wrap">
-    <h2>Projects</h2>
-    <p class="lead">Open source, with the evaluation and its limits written down next to the code.</p>
-    <div class="projects">
-
-      <article class="proj">
-        <h3><a href="https://github.com/YashSuryavanshi/docs-rag-assistant">Technical documentation RAG assistant</a></h3>
-        <div class="tags"><span>Python</span><span>Qdrant</span><span>BM25</span><span>Cross-encoder</span><span>FastAPI</span><span>Kubernetes</span></div>
-        <div class="steps" aria-label="Pipeline"><span>question</span><b>→</b><span>dense + BM25</span><b>→</b><span>RRF</span><b>→</b><span class="hot">rerank</span><b>→</b><span>top 5</span><b>→</b><span>cited answer</span></div>
-        <p>Answers questions over the vLLM documentation (2,628 chunks) and cites its sources. It re-indexes only the files that changed, using an embedding cache, and a quality gate in CI fails the build if retrieval metrics drop.</p>
-        <div class="chart" id="rag"><div class="cap">Retrieval MRR on 36 hand-labelled questions (top 5)</div></div>
-        <p class="note">Hybrid search alone scored below dense: BM25 found more relevant files but pushed noise into the top ranks. The reranker turned those extra candidates into a gain, and it also raised context precision from 0.81 to 0.86.</p>
-        <a class="more" href="https://github.com/YashSuryavanshi/docs-rag-assistant">View on GitHub →</a>
-      </article>
-
-      <article class="proj">
-        <h3><a href="https://github.com/YashSuryavanshi/evidence-fusion">EvidenceFusion: multimodal decision engine</a></h3>
-        <div class="tags"><span>Python</span><span>Dempster–Shafer</span><span>FastAPI</span><span>Docker</span><span>Prometheus</span></div>
-        <div class="steps" aria-label="Pipeline"><span>image · audio · text · records</span><b>→</b><span>reliability β</span><b>→</b><span class="hot">Dempster fusion</span><b>→</b><span>decide or abstain</span></div>
-        <p>Weights each source by how reliable it is in context, detects when sources conflict, and abstains when the evidence is too weak. An LLM may phrase the explanation, but its text must pass a grounding check and it can never change the decision. The fusion core is pure Python, covered by 227 tests.</p>
-        <div class="chart" id="ece"><div class="cap">Calibration error (ECE, lower is better), mean of 5 seeds × 1,000 cases</div></div>
-        <p class="note">With learned reliability it reached 93.7% accuracy on the cases it decided, at 55% coverage. Removing any one modality never flipped a decision; the engine reported more uncertainty instead.</p>
-        <a class="more" href="https://github.com/YashSuryavanshi/evidence-fusion">View on GitHub →</a>
-      </article>
-
-    </div>
-
-    <div class="minor">
-      <a href="https://github.com/YashSuryavanshi/MachineLearning-CS771-"><b>Machine learning (CS771)</b><span>IIT Kanpur course assignments and solutions</span></a>
-      <a href="https://github.com/YashSuryavanshi/ComputationalGenomics-CS690-"><b>Computational genomics (CS690)</b><span>IIT Kanpur coursework notebooks</span></a>
-      <a href="https://github.com/YashSuryavanshi/HumanEmotionsDetection-Deep-Learning-"><b>Human emotion detection</b><span>Deep learning on facial expressions</span></a>
-    </div>
-  </div>
-</section>
-
-<section class="band panel" id="writing">
-  <div class="wrap">
-    <h2>Writing</h2>
-    <p class="lead">Notes from building and serving models: what I measured, what worked, and what didn't.</p>
-    {% if site.posts.size > 0 %}
-    <ul class="posts">
-      {% for post in site.posts limit:3 %}
-      <li><a href="{{ post.url | relative_url }}">
-        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %b %Y' }}</time>
-        <div><h3>{{ post.title }}</h3><p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 32 }}</p></div>
-        <span class="rt">{{ post.content | number_of_words | divided_by: 220 | plus: 1 }} min</span>
-      </a></li>
-      {% endfor %}
-    </ul>
-    <a class="more-link" href="{{ '/writing/' | relative_url }}">All writing →</a>
-    {% else %}
-    <p class="empty">The first articles are on their way. Subscribe to the <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a> to get them when they're published.</p>
-    {% endif %}
-  </div>
-</section>
-
-<section class="band" id="education">
-  <div class="wrap split">
-    <div>
-      <h2>Education</h2>
-      <div class="edu">
-        <h3>Indian Institute of Technology Kanpur</h3>
-        <div class="meta"><b>B.Tech, Biological Sciences and Bioengineering</b>Minor in Machine Learning · <span class="mono">2021 – 2025</span></div>
-        <div class="cpi">8.51<small> / 10</small></div>
-        <div class="meta">Cumulative performance index</div>
-      </div>
-    </div>
-    <div>
-      <h2>Languages</h2>
-      <div class="edu">
-        <h3>Python, SQL, C/C++</h3>
-        <p class="meta">Python for models, services and pipelines; SQL for analytics on Snowflake and ClickHouse; C/C++ from coursework and algorithms practice.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="band contact" id="contact">
-  <div class="wrap">
-    <h2>Contact</h2>
-    <p>Happy to talk about LLM serving, speech models and ML engineering.</p>
-    <div class="mail">suryavanshiyash2001@gmail.com</div>
-    <div class="btns">
-      <a class="btn primary" href="mailto:suryavanshiyash2001@gmail.com">Email me</a>
-      <a class="btn" href="https://www.linkedin.com/in/suryavanshiyash">LinkedIn</a>
-      <a class="btn" href="https://github.com/YashSuryavanshi">GitHub</a>
-    </div>
-  </div>
-</section>
+    <p class="colophon">Built with Jekyll and hosted on GitHub Pages. Source on <a href="https://github.com/YashSuryavanshi/YashSuryavanshi.github.io">GitHub</a>. Email: suryavanshiyash2001@gmail.com</p>
+  </main>
+</div>
 
 <script>
 {
-  const icon = {
-    serve: '<path d="M4 5h16v5H4zM4 14h16v5H4z"/><path d="M8 7.5h.01M8 16.5h.01M12 7.5h5M12 16.5h5"/>',
-    speech: '<path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 11v2M21 12h0"/>',
-    tune: '<path d="M5 4v16M12 4v16M19 4v16"/><circle cx="5" cy="9" r="2"/><circle cx="12" cy="15" r="2"/><circle cx="19" cy="7" r="2"/>',
-    search: '<circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5M8 10.5h5"/>',
-    data: '<ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/>',
-    ml: '<circle cx="5" cy="7" r="2"/><circle cx="5" cy="17" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><path d="M7 7h3M7 17h3M14 5l3.5 5.5M14 19l3.5-5.5M5 9v6"/>'
-  };
-  const areas = [
-    ['serve', 'LLM inference and serving', 'Getting more requests through each GPU: batching, separating the API from the engine, and watching utilisation in prefill and decode.', ['vLLM', 'FastAPI', 'async Python', 'speculative decoding', 'quantization']],
-    ['speech', 'Speech and voice', 'Voice assistants on multimodal LLMs, and text-to-speech that stays fast under load.', ['text-to-speech', 'voice cloning', 'Redis', 'CDN caching']],
-    ['tune', 'Model adaptation', 'Fine-tuning for long conversations and domain gaps, and making production models smaller and faster.', ['PyTorch', 'Hugging Face Transformers', 'LoRA', 'knowledge distillation']],
-    ['search', 'Retrieval and evaluation', 'Hybrid retrieval with reranking, and evaluation that fails the build when quality drops.', ['RAG', 'Qdrant', 'BM25', 'cross-encoders', 'AI agents']],
-    ['data', 'Platform and data', 'Secure request paths, gateways, pipelines and the monitoring that keeps them up.', ['Docker', 'Kubernetes', 'GitHub Actions', 'Prometheus', 'Grafana', 'Snowflake', 'ClickHouse', 'AWS S3', 'Linux']],
-    ['ml', 'ML foundations', 'Classical and deep learning across text, vision and audio.', ['scikit-learn', 'pandas', 'NumPy', 'NLP', 'computer vision']]
-  ];
-  document.getElementById('areas').innerHTML = areas.map(([k, t, d, tools]) =>
-    `<div class="area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icon[k]}</svg><h3>${t}</h3><p>${d}</p><div class="tags">${tools.map(x => `<span>${x}</span>`).join('')}</div></div>`).join('');
-
-  const bars = (id, rows, max, digits) => {
-    document.getElementById(id).insertAdjacentHTML('beforeend', rows.map(([label, v, best]) =>
-      `<div class="row${best ? ' best' : ''}"><span>${label}</span><div class="bar"><i style="width:${(v / max * 100).toFixed(1)}%"></i></div><output>${v.toFixed(digits)}</output></div>`).join(''));
-  };
-  bars('rag', [['Dense only', .859], ['BM25 only', .654], ['Hybrid (RRF)', .831], ['Hybrid + rerank', .905, 1]], 1, 2);
-  bars('ece', [['Score average', .132], ['Bayes', .100], ['Dempster', .034, 1], ['Dempster + learned', .050]], .14, 3);
-
-  const h = [14,26,40,22,52,70,44,30,58,84,62,38,24,46,72,90,66,42,28,54,78,50,32,20,36,18,10];
-  document.getElementById('wave').innerHTML = h.map((v, i) => `<rect x="${24 + i * 5.4}" y="${226 - v / 2}" width="3.2" height="${v}" rx="1.6" opacity="${.35 + v / 160}"/>`).join('');
-  document.getElementById('pins').innerHTML = [236, 256, 276, 296, 316, 336].map(x => `<rect x="${x}" y="142" width="6" height="16" rx="1"/><rect x="${x}" y="294" width="6" height="16" rx="1"/>`).join('');
+  const links = [...document.querySelectorAll('.toc a')];
+  const byId = Object.fromEntries(links.map(a => [a.hash.slice(1), a]));
+  const spy = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) {
+      links.forEach(a => a.classList.remove('on'));
+      byId[e.target.id]?.classList.add('on');
+    }
+  }, { rootMargin: '-35% 0px -60% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
 }
 </script>
