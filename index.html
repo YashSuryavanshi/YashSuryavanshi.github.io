@@ -1,218 +1,89 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yash Suryavanshi</title>
-<meta name="claude:search" content="A one-page personal portfolio for an AI/ML engineer, covering work experience, projects with measured results, skills, education and contact links. It opens with an illustration of speech flowing through a language model into a structured action, set in a clean editorial style with serif headlines, red accents and slate panels. Also known as a resume site or developer homepage.">
-<meta name="description" content="Yash Suryavanshi, AI/ML engineer. Voice assistants on multimodal LLMs, LLM serving with vLLM, fine-tuning, RAG and data infrastructure.">
-<meta property="og:title" content="Yash Suryavanshi, AI/ML engineer">
-<meta property="og:description" content="Voice assistants on multimodal LLMs, LLM serving with vLLM, fine-tuning, RAG and data infrastructure.">
-<meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23e3120b'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' font-weight='700' fill='white' text-anchor='middle'%3EYS%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;
-  --bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#e9eef1);--soft:light-dark(#4a5258,#a9b6bd);
-  --red:light-dark(#e3120b,#ff4d45);--slate:light-dark(#2e6f8e,#6fb0cf);--panel:light-dark(#e3ecf0,#172730);
-  --rule:light-dark(#c9d6dc,#2a3d48);--card:light-dark(#ffffff,#1d313c);--chip:light-dark(#121212,#0a1115)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
-h1{font-size:clamp(38px,6vw,56px)}
-h2{font-size:clamp(30px,4vw,42px);margin-bottom:28px}
-h3{font-size:clamp(21px,2.4vw,26px)}
-p{margin:0 0 14px;max-width:68ch}
-a{color:inherit;text-decoration-color:var(--red);text-underline-offset:3px}
-a:hover{color:var(--red)}
-a:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:2px}
-.band{padding-block:clamp(40px,6vw,80px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.panel{background:var(--panel)}
-
-/* nav */
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);padding-inline:max(5vw,16px)}
-nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
-.tab{background:var(--red);color:#fff;font:600 15px/1 "Source Serif 4",Georgia,serif;padding:10px 11px;text-decoration:none;border-radius:2px}
-.tab:hover{color:#fff}
-nav .links{display:flex;gap:4px 18px;margin-left:auto;flex-wrap:wrap}
-nav .links a{text-decoration:none;font-weight:500;font-size:15px;padding:10px 0}
-
-/* hero */
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
-.role{font-size:clamp(18px,2vw,21px);color:var(--slate);font-weight:600;margin:14px 0 18px}
-.lede{font-size:17.5px}
-.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1.5px solid var(--ink);border-radius:3px;text-decoration:none;font-weight:600;font-size:15px}
-.btn.primary{background:var(--red);border-color:var(--red);color:#fff}
-.btn.primary:hover{color:#fff;filter:brightness(1.08)}
-.btn:hover{border-color:var(--red)}
-.hero svg{width:100%;height:auto;display:block}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
-
-/* experience */
-.job{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(16px,4vw,56px);padding-block:36px;border-top:1px solid var(--rule)}
-.job:first-of-type{border-top:2px solid var(--ink)}
-.meta{color:var(--soft);font-size:15px;margin-top:8px}
-.meta b{display:block;color:var(--slate);font-weight:600;font-size:16px;margin-bottom:2px}
-.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:20px 28px;margin-bottom:24px}
-.fig strong{display:block;font:600 clamp(34px,4vw,46px)/1 "Source Serif 4",Georgia,serif;color:var(--red);margin-bottom:8px}
-.fig span{font-size:15px;color:var(--soft);display:block}
-ul{margin:0;padding-left:20px}
-li{margin-bottom:8px;max-width:72ch}
-li::marker{color:var(--red)}
-@media(max-width:720px){.job{grid-template-columns:minmax(0,1fr)}}
-
-/* projects */
-.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:28px}
-.proj{background:var(--card);border-radius:4px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column}
-.proj h3 a{text-decoration:none}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 18px}
-.tags span{font-size:13px;padding:3px 9px;border-radius:20px;background:var(--panel);color:var(--slate);font-weight:500}
-.chart{margin:8px 0 18px}
-.chart .cap{font-size:14px;font-weight:600;margin-bottom:10px}
-.row{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) 46px;gap:10px;align-items:center;font-size:14px;margin-bottom:7px}
-.row .bar{height:14px;background:var(--rule);border-radius:2px;position:relative;overflow:hidden}
-.row .bar i{position:absolute;inset:0 auto 0 0;background:var(--slate);border-radius:2px}
-.row.best .bar i{background:var(--red)}
-.row.best{font-weight:600}
-.row output{text-align:right;font-variant-numeric:tabular-nums}
-.note{font-size:14px;color:var(--soft)}
-.proj .more{margin-top:auto;padding-top:10px;font-weight:600;font-size:15px}
-.minor{margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:4px 28px}
-.minor a{display:block;padding:14px 0;border-top:1px solid var(--rule);text-decoration:none}
-.minor a b{display:block;font-weight:600}
-.minor a span{font-size:14px;color:var(--soft)}
-
-/* skills + education */
-.split{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
-@media(max-width:820px){.split{grid-template-columns:minmax(0,1fr)}}
-dl{margin:0;display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:0 20px}
-dt{font-weight:600;padding:12px 0;border-top:1px solid var(--rule)}
-dd{margin:0;padding:12px 0;border-top:1px solid var(--rule);color:var(--soft)}
-@media(max-width:560px){dl{grid-template-columns:minmax(0,1fr)}dd{border-top:0;padding-top:0}}
-.edu{border-top:2px solid var(--ink);padding-top:16px}
-.edu .cpi{font:600 46px/1 "Source Serif 4",Georgia,serif;color:var(--red);margin:20px 0 4px}
-
-/* contact */
-.contact{background:var(--chip);color:#e9eef1}
-.contact .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px}
-.contact p{color:#a9b6bd}
-.contact .btn{border-color:#e9eef1;color:#e9eef1}
-.contact .btn.primary{color:#fff;border-color:var(--red)}
-.contact .mail{font-size:clamp(18px,2.4vw,24px);font-weight:600;overflow-wrap:anywhere}
-footer{background:var(--chip);color:#7f8f98;font-size:14px;padding:0 max(5vw,16px) 28px}
-footer .wrap{border-top:1px solid #2a3d48;padding-top:20px}
-</style>
-</head>
-<body>
-
-<nav>
-  <div class="wrap">
-    <a class="tab" href="#top" aria-label="Back to top">YS</a>
-    <div class="links">
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-      <a href="Yash_Suryavanshi.pdf">Resume</a>
-    </div>
-  </div>
-</nav>
-
+---
+layout: default
+title: Yash Suryavanshi, AI/ML engineer
+---
 <header class="band panel hero" id="top">
   <div class="wrap">
     <div>
       <h1>Yash Suryavanshi</h1>
-      <p class="role">AI/ML engineer at Visio Apps (Louie Voice)</p>
-      <p class="lede">I build voice assistants on multimodal LLMs that turn what a customer says into a structured action, along with the serving stack that runs them. I've worked on GPU throughput with vLLM, LoRA fine-tuning, distillation, speech synthesis and the data pipelines behind all of it.</p>
+      <p class="role"><b>AI/ML engineer</b> at Visio Apps (Louie Voice)</p>
+      <p>I build voice assistants on multimodal LLMs that turn what a customer says into a structured action, and I build the software that serves them in production. Most of my work happens where models meet systems: GPU throughput, batching, fine-tuning, caching, security and the data pipelines underneath.</p>
       <p>IIT Kanpur graduate, with a minor in machine learning.</p>
       <div class="btns">
         <a class="btn primary" href="#contact">Get in touch</a>
-        <a class="btn" href="https://github.com/YashSuryavanshi">GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/suryavanshiyash">LinkedIn</a>
-        <a class="btn" href="Yash_Suryavanshi.pdf">Resume (PDF)</a>
+        <a class="btn" href="https://github.com/YashSuryavanshi"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/suryavanshiyash"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>LinkedIn</a>
+        <a class="btn" href="/Yash_Suryavanshi.pdf">Resume (PDF)</a>
       </div>
     </div>
 
-    <svg viewBox="0 0 600 440" role="img" aria-label="Illustration: a spoken request becomes a waveform, passes through a multimodal LLM served on vLLM, and comes out as a structured JSON action with two steps.">
+    <svg viewBox="0 0 600 430" role="img" aria-label="Illustration: a spoken request becomes a waveform, passes through a multimodal LLM served on vLLM, and comes out as a structured JSON action with two steps.">
       <defs>
-        <linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a8db3"/><stop offset="1" stop-color="#1d4d66"/></linearGradient>
-        <linearGradient id="flow" x1="0" x2="1"><stop offset="0" stop-color="var(--slate)" stop-opacity=".25"/><stop offset="1" stop-color="var(--red)"/></linearGradient>
+        <linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a33"/><stop offset="1" stop-color="#c23c00"/></linearGradient>
+        <linearGradient id="flow" x1="0" x2="1"><stop offset="0" stop-color="var(--soft)" stop-opacity=".3"/><stop offset="1" stop-color="var(--acc)"/></linearGradient>
       </defs>
+      <path d="M24 46 h232 a14 14 0 0 1 14 14 v46 a14 14 0 0 1 -14 14 h-178 l-22 20 v-20 h-32 a14 14 0 0 1 -14 -14 v-46 a14 14 0 0 1 14 -14z" fill="var(--card)" stroke="var(--rule)"/>
+      <text x="38" y="78" font-family="Geist,sans-serif" font-size="15" fill="var(--ink)">"Check my balance and</text>
+      <text x="38" y="100" font-family="Geist,sans-serif" font-size="15" fill="var(--ink)">pay 2,000 to Ramesh"</text>
 
-      <!-- speech bubble -->
-      <g>
-        <path d="M24 52 h232 a14 14 0 0 1 14 14 v46 a14 14 0 0 1 -14 14 h-178 l-22 20 v-20 h-32 a14 14 0 0 1 -14 -14 v-46 a14 14 0 0 1 14 -14z" fill="var(--card)" stroke="var(--rule)"/>
-        <text x="38" y="84" font-family="Inter,sans-serif" font-size="15" fill="var(--ink)">"Check my balance and</text>
-        <text x="38" y="106" font-family="Inter,sans-serif" font-size="15" fill="var(--ink)">pay 2,000 to Ramesh"</text>
+      <g fill="var(--ink)" id="wave"></g>
+      <text x="24" y="312" font-family="Geist Mono,monospace" font-size="12.5" fill="var(--soft)">audio in</text>
+
+      <path d="M172 226 H218" stroke="url(#flow)" stroke-width="3" fill="none"/>
+      <path d="M362 226 H402" stroke="var(--acc)" stroke-width="3" fill="none"/>
+      <path d="M398 219 l9 7 -9 7z" fill="var(--acc)"/>
+
+      <ellipse cx="290" cy="324" rx="84" ry="10" fill="#000" opacity=".14"/>
+      <g fill="var(--soft)" opacity=".75" id="pins"></g>
+      <rect x="218" y="154" width="144" height="144" rx="12" fill="#0b0b0c"/>
+      <path d="M230 154 h120 a12 12 0 0 1 12 12 v6 h-144 v-6 a12 12 0 0 1 12 -12z" fill="#fff" opacity=".09"/>
+      <rect x="244" y="180" width="92" height="92" rx="5" fill="url(#die)"/>
+      <path d="M244 203 h92 M244 226 h92 M244 249 h92 M267 180 v92 M290 180 v92 M313 180 v92" stroke="#fff" stroke-opacity=".25"/>
+      <rect x="244" y="180" width="92" height="3" fill="#fff" opacity=".4"/>
+      <text x="290" y="342" text-anchor="middle" font-family="Geist,sans-serif" font-size="13.5" font-weight="600" fill="var(--ink)">multimodal LLM</text>
+      <text x="290" y="360" text-anchor="middle" font-family="Geist Mono,monospace" font-size="12.5" fill="var(--soft)">vLLM · batched</text>
+
+      <rect x="419" y="139" width="172" height="196" rx="10" fill="#000" opacity=".12"/>
+      <rect x="414" y="132" width="172" height="196" rx="10" fill="#0b0b0c"/>
+      <circle cx="430" cy="148" r="4" fill="#ff4f00"/><circle cx="443" cy="148" r="4" fill="#55585e"/><circle cx="456" cy="148" r="4" fill="#55585e"/>
+      <g font-family="Geist Mono,Consolas,monospace" font-size="12.5" fill="#ececee">
+        <text x="426" y="180">{ "steps": [</text>
+        <text x="436" y="200">{ "intent":</text>
+        <text x="448" y="218" fill="#a8d38b">"check_balance" },</text>
+        <text x="436" y="240">{ "intent":</text>
+        <text x="448" y="258" fill="#a8d38b">"transfer",</text>
+        <text x="448" y="276">"amount": <tspan fill="#ff8a50">2000</tspan>,</text>
+        <text x="448" y="294">"payee": <tspan fill="#a8d38b">"Ramesh"</tspan> }</text>
+        <text x="426" y="314">] }</text>
       </g>
-
-      <!-- waveform -->
-      <g fill="var(--slate)" id="wave"></g>
-      <text x="24" y="318" font-family="Inter,sans-serif" font-size="13" fill="var(--soft)">spoken request</text>
-
-      <!-- flow lines into chip -->
-      <path d="M172 232 C 196 232, 196 232, 218 232" stroke="url(#flow)" stroke-width="3" fill="none"/>
-      <path d="M362 232 C 384 232, 384 232, 404 232" stroke="var(--red)" stroke-width="3" fill="none"/>
-      <path d="M398 225 l9 7 -9 7z" fill="var(--red)"/>
-
-      <!-- chip: shadow, pins, body, die -->
-      <ellipse cx="290" cy="330" rx="84" ry="10" fill="#000" opacity=".12"/>
-      <g fill="var(--soft)" opacity=".7">
-        <rect x="236" y="148" width="6" height="16" rx="1"/><rect x="256" y="148" width="6" height="16" rx="1"/><rect x="276" y="148" width="6" height="16" rx="1"/><rect x="296" y="148" width="6" height="16" rx="1"/><rect x="316" y="148" width="6" height="16" rx="1"/><rect x="336" y="148" width="6" height="16" rx="1"/>
-        <rect x="236" y="300" width="6" height="16" rx="1"/><rect x="256" y="300" width="6" height="16" rx="1"/><rect x="276" y="300" width="6" height="16" rx="1"/><rect x="296" y="300" width="6" height="16" rx="1"/><rect x="316" y="300" width="6" height="16" rx="1"/><rect x="336" y="300" width="6" height="16" rx="1"/>
-      </g>
-      <rect x="218" y="160" width="144" height="144" rx="10" fill="var(--chip)"/>
-      <path d="M228 160 h124 a10 10 0 0 1 10 10 v6 h-144 v-6 a10 10 0 0 1 10 -10z" fill="#fff" opacity=".08"/>
-      <rect x="244" y="186" width="92" height="92" rx="4" fill="url(#die)"/>
-      <g stroke="#fff" stroke-opacity=".22" stroke-width="1">
-        <path d="M244 209 h92 M244 232 h92 M244 255 h92 M267 186 v92 M290 186 v92 M313 186 v92"/>
-      </g>
-      <rect x="244" y="186" width="92" height="3" fill="#fff" opacity=".35"/>
-      <text x="290" y="346" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="var(--ink)">multimodal LLM</text>
-      <text x="290" y="364" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="var(--soft)">served on vLLM, batched</text>
-
-      <!-- JSON card -->
-      <rect x="414" y="138" width="172" height="196" rx="8" fill="#000" opacity=".10" transform="translate(5 7)"/>
-      <rect x="414" y="138" width="172" height="196" rx="8" fill="var(--card)" stroke="var(--rule)"/>
-      <rect x="414" y="138" width="172" height="26" rx="8" fill="var(--red)"/>
-      <rect x="414" y="152" width="172" height="12" fill="var(--red)"/>
-      <circle cx="428" cy="151" r="3.5" fill="#fff" opacity=".8"/><circle cx="440" cy="151" r="3.5" fill="#fff" opacity=".55"/><circle cx="452" cy="151" r="3.5" fill="#fff" opacity=".35"/>
-      <g font-family="ui-monospace,Consolas,monospace" font-size="12.5" fill="var(--ink)">
-        <text x="426" y="186">{ "steps": [</text>
-        <text x="436" y="206">{ "intent":</text>
-        <text x="448" y="224" fill="var(--slate)">"check_balance" },</text>
-        <text x="436" y="246">{ "intent":</text>
-        <text x="448" y="264" fill="var(--slate)">"transfer",</text>
-        <text x="448" y="282">"amount": <tspan fill="var(--red)">2000</tspan>,</text>
-        <text x="448" y="300">"payee": <tspan fill="var(--slate)">"Ramesh"</tspan> }</text>
-        <text x="426" y="320">] }</text>
-      </g>
-      <text x="414" y="364" font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="var(--ink)">structured action</text>
-      <text x="414" y="382" font-family="Inter,sans-serif" font-size="13" fill="var(--soft)">ready for the app to run</text>
+      <text x="414" y="358" font-family="Geist,sans-serif" font-size="13.5" font-weight="600" fill="var(--ink)">structured action</text>
+      <text x="414" y="376" font-family="Geist Mono,monospace" font-size="12.5" fill="var(--soft)">JSON the app can run</text>
     </svg>
   </div>
 </header>
 
-<section class="band" id="experience">
+<section class="band" id="focus">
+  <div class="wrap">
+    <h2>What I work on</h2>
+    <p class="lead">The tools I use day to day, grouped by the problems they solve.</p>
+    <div class="areas" id="areas"></div>
+  </div>
+</section>
+
+<section class="band panel" id="work">
   <div class="wrap">
     <h2>Experience</h2>
+    <p class="lead">Production ML and data engineering, measured in throughput, cost and uptime.</p>
 
     <article class="job">
       <div>
         <h3>Visio Apps (Louie Voice)</h3>
-        <div class="meta"><b>AI/ML Engineer</b>Apr 2026 to present · India</div>
+        <div class="meta"><b>AI/ML Engineer</b><span class="mono">Apr 2026 – present</span> · India</div>
       </div>
       <div>
         <div class="figs">
           <div class="fig"><strong>3×</strong><span>average serving throughput, up to 5×, after moving to vLLM, decoupling async FastAPI from the engine and batching requests</span></div>
-          <div class="fig"><strong>80–90%</strong><span>GPU utilisation in prefill, up from 50–60%. In decode it rose from 8–10% to 30–40%, which means fewer GPUs per deployment</span></div>
+          <div class="fig"><strong>80–90%</strong><span>GPU utilisation in prefill, up from 50–60%. In decode it rose from 8–10% to 30–40%, so each deployment needs fewer GPUs</span></div>
           <div class="fig"><strong>100×</strong><span>text-to-speech throughput on cached requests, from a three-layer cache (in-memory, Redis, CDN) of sentence, name and number audio stitched together on request</span></div>
         </div>
         <ul>
@@ -227,7 +98,7 @@ footer .wrap{border-top:1px solid #2a3d48;padding-top:20px}
     <article class="job">
       <div>
         <h3>CIFDAQ Blockchain Ecosystem India</h3>
-        <div class="meta"><b>Data Analyst</b>Jul 2025 to Mar 2026 · Mumbai</div>
+        <div class="meta"><b>Data Analyst</b><span class="mono">Jul 2025 – Mar 2026</span> · Mumbai</div>
       </div>
       <div>
         <div class="figs">
@@ -244,27 +115,30 @@ footer .wrap{border-top:1px solid #2a3d48;padding-top:20px}
   </div>
 </section>
 
-<section class="band panel" id="projects">
+<section class="band" id="projects">
   <div class="wrap">
     <h2>Projects</h2>
+    <p class="lead">Open source, with the evaluation and its limits written down next to the code.</p>
     <div class="projects">
 
       <article class="proj">
         <h3><a href="https://github.com/YashSuryavanshi/docs-rag-assistant">Technical documentation RAG assistant</a></h3>
-        <div class="tags"><span>Qdrant</span><span>BM25</span><span>Cross-encoder</span><span>FastAPI</span><span>Kubernetes</span></div>
-        <p>Answers questions over the vLLM documentation, citing its sources. It combines dense and BM25 retrieval with reciprocal rank fusion and reranks the results with a cross-encoder, over 2,628 chunks. It re-indexes only the files that changed, using an embedding cache, and a CI quality gate fails the build if retrieval metrics drop.</p>
+        <div class="tags"><span>Python</span><span>Qdrant</span><span>BM25</span><span>Cross-encoder</span><span>FastAPI</span><span>Kubernetes</span></div>
+        <div class="steps" aria-label="Pipeline"><span>question</span><b>→</b><span>dense + BM25</span><b>→</b><span>RRF</span><b>→</b><span class="hot">rerank</span><b>→</b><span>top 5</span><b>→</b><span>cited answer</span></div>
+        <p>Answers questions over the vLLM documentation (2,628 chunks) and cites its sources. It re-indexes only the files that changed, using an embedding cache, and a quality gate in CI fails the build if retrieval metrics drop.</p>
         <div class="chart" id="rag"><div class="cap">Retrieval MRR on 36 hand-labelled questions (top 5)</div></div>
-        <p class="note">Hybrid search alone scored below dense: BM25 found more relevant files but pushed noise into the top ranks. The reranker is what turned those extra candidates into a gain, and it also raised context precision from 0.81 to 0.86.</p>
-        <a class="more" href="https://github.com/YashSuryavanshi/docs-rag-assistant">Code and full evaluation on GitHub</a>
+        <p class="note">Hybrid search alone scored below dense: BM25 found more relevant files but pushed noise into the top ranks. The reranker turned those extra candidates into a gain, and it also raised context precision from 0.81 to 0.86.</p>
+        <a class="more" href="https://github.com/YashSuryavanshi/docs-rag-assistant">View on GitHub →</a>
       </article>
 
       <article class="proj">
         <h3><a href="https://github.com/YashSuryavanshi/evidence-fusion">EvidenceFusion: multimodal decision engine</a></h3>
-        <div class="tags"><span>Dempster–Shafer</span><span>FastAPI</span><span>Docker</span><span>Prometheus</span></div>
-        <p>Combines vision, audio and text evidence using Dempster–Shafer theory. Each source is weighted by how reliable it is in context. The engine detects when sources conflict and abstains when the evidence is too weak to decide. An LLM may phrase the explanation, but its text must pass a grounding check and it can never change the decision.</p>
-        <div class="chart" id="ece"><div class="cap">Calibration error (ECE, lower is better), held-out synthetic cases</div></div>
-        <p class="note">With learned reliability it reached 93.7% accuracy on the cases it decided, at 55% coverage. Averaged over 5 seeds × 1,000 cases, and covered by 227 tests.</p>
-        <a class="more" href="https://github.com/YashSuryavanshi/evidence-fusion">Code, theory notes and benchmarks on GitHub</a>
+        <div class="tags"><span>Python</span><span>Dempster–Shafer</span><span>FastAPI</span><span>Docker</span><span>Prometheus</span></div>
+        <div class="steps" aria-label="Pipeline"><span>image · audio · text · records</span><b>→</b><span>reliability β</span><b>→</b><span class="hot">Dempster fusion</span><b>→</b><span>decide or abstain</span></div>
+        <p>Weights each source by how reliable it is in context, detects when sources conflict, and abstains when the evidence is too weak. An LLM may phrase the explanation, but its text must pass a grounding check and it can never change the decision. The fusion core is pure Python, covered by 227 tests.</p>
+        <div class="chart" id="ece"><div class="cap">Calibration error (ECE, lower is better), mean of 5 seeds × 1,000 cases</div></div>
+        <p class="note">With learned reliability it reached 93.7% accuracy on the cases it decided, at 55% coverage. Removing any one modality never flipped a decision; the engine reported more uncertainty instead.</p>
+        <a class="more" href="https://github.com/YashSuryavanshi/evidence-fusion">View on GitHub →</a>
       </article>
 
     </div>
@@ -277,19 +151,43 @@ footer .wrap{border-top:1px solid #2a3d48;padding-top:20px}
   </div>
 </section>
 
-<section class="band" id="skills">
+<section class="band panel" id="writing">
+  <div class="wrap">
+    <h2>Writing</h2>
+    <p class="lead">Notes from building and serving models: what I measured, what worked, and what didn't.</p>
+    {% if site.posts.size > 0 %}
+    <ul class="posts">
+      {% for post in site.posts limit:3 %}
+      <li><a href="{{ post.url | relative_url }}">
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %b %Y' }}</time>
+        <div><h3>{{ post.title }}</h3><p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 32 }}</p></div>
+        <span class="rt">{{ post.content | number_of_words | divided_by: 220 | plus: 1 }} min</span>
+      </a></li>
+      {% endfor %}
+    </ul>
+    <a class="more-link" href="{{ '/writing/' | relative_url }}">All writing →</a>
+    {% else %}
+    <p class="empty">The first articles are on their way. Subscribe to the <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a> to get them when they're published.</p>
+    {% endif %}
+  </div>
+</section>
+
+<section class="band" id="education">
   <div class="wrap split">
-    <div>
-      <h2>Skills</h2>
-      <dl id="skilllist"></dl>
-    </div>
     <div>
       <h2>Education</h2>
       <div class="edu">
         <h3>Indian Institute of Technology Kanpur</h3>
-        <div class="meta"><b>B.Tech, Biological Sciences and Bioengineering</b>Minor in Machine Learning · 2021 to 2025</div>
-        <div class="cpi">8.51<small style="font-size:22px;color:var(--soft)"> / 10</small></div>
+        <div class="meta"><b>B.Tech, Biological Sciences and Bioengineering</b>Minor in Machine Learning · <span class="mono">2021 – 2025</span></div>
+        <div class="cpi">8.51<small> / 10</small></div>
         <div class="meta">Cumulative performance index</div>
+      </div>
+    </div>
+    <div>
+      <h2>Languages</h2>
+      <div class="edu">
+        <h3>Python, SQL, C/C++</h3>
+        <p class="meta">Python for models, services and pipelines; SQL for analytics on Snowflake and ClickHouse; C/C++ from coursework and algorithms practice.</p>
       </div>
     </div>
   </div>
@@ -297,11 +195,9 @@ footer .wrap{border-top:1px solid #2a3d48;padding-top:20px}
 
 <section class="band contact" id="contact">
   <div class="wrap">
-    <div>
-      <h2>Contact</h2>
-      <p>I'm open to conversations about ML engineering, LLM serving and speech roles.</p>
-      <div class="mail">suryavanshiyash2001@gmail.com</div>
-    </div>
+    <h2>Contact</h2>
+    <p>Happy to talk about LLM serving, speech models and ML engineering.</p>
+    <div class="mail">suryavanshiyash2001@gmail.com</div>
     <div class="btns">
       <a class="btn primary" href="mailto:suryavanshiyash2001@gmail.com">Email me</a>
       <a class="btn" href="https://www.linkedin.com/in/suryavanshiyash">LinkedIn</a>
@@ -309,10 +205,28 @@ footer .wrap{border-top:1px solid #2a3d48;padding-top:20px}
     </div>
   </div>
 </section>
-<footer><div class="wrap">© <span id="yr">2026</span> Yash Suryavanshi</div></footer>
 
 <script>
 {
+  const icon = {
+    serve: '<path d="M4 5h16v5H4zM4 14h16v5H4z"/><path d="M8 7.5h.01M8 16.5h.01M12 7.5h5M12 16.5h5"/>',
+    speech: '<path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 11v2M21 12h0"/>',
+    tune: '<path d="M5 4v16M12 4v16M19 4v16"/><circle cx="5" cy="9" r="2"/><circle cx="12" cy="15" r="2"/><circle cx="19" cy="7" r="2"/>',
+    search: '<circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5M8 10.5h5"/>',
+    data: '<ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/>',
+    ml: '<circle cx="5" cy="7" r="2"/><circle cx="5" cy="17" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><path d="M7 7h3M7 17h3M14 5l3.5 5.5M14 19l3.5-5.5M5 9v6"/>'
+  };
+  const areas = [
+    ['serve', 'LLM inference and serving', 'Getting more requests through each GPU: batching, separating the API from the engine, and watching utilisation in prefill and decode.', ['vLLM', 'FastAPI', 'async Python', 'speculative decoding', 'quantization']],
+    ['speech', 'Speech and voice', 'Voice assistants on multimodal LLMs, and text-to-speech that stays fast under load.', ['text-to-speech', 'voice cloning', 'Redis', 'CDN caching']],
+    ['tune', 'Model adaptation', 'Fine-tuning for long conversations and domain gaps, and making production models smaller and faster.', ['PyTorch', 'Hugging Face Transformers', 'LoRA', 'knowledge distillation']],
+    ['search', 'Retrieval and evaluation', 'Hybrid retrieval with reranking, and evaluation that fails the build when quality drops.', ['RAG', 'Qdrant', 'BM25', 'cross-encoders', 'AI agents']],
+    ['data', 'Platform and data', 'Secure request paths, gateways, pipelines and the monitoring that keeps them up.', ['Docker', 'Kubernetes', 'GitHub Actions', 'Prometheus', 'Grafana', 'Snowflake', 'ClickHouse', 'AWS S3', 'Linux']],
+    ['ml', 'ML foundations', 'Classical and deep learning across text, vision and audio.', ['scikit-learn', 'pandas', 'NumPy', 'NLP', 'computer vision']]
+  ];
+  document.getElementById('areas').innerHTML = areas.map(([k, t, d, tools]) =>
+    `<div class="area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icon[k]}</svg><h3>${t}</h3><p>${d}</p><div class="tags">${tools.map(x => `<span>${x}</span>`).join('')}</div></div>`).join('');
+
   const bars = (id, rows, max, digits) => {
     document.getElementById(id).insertAdjacentHTML('beforeend', rows.map(([label, v, best]) =>
       `<div class="row${best ? ' best' : ''}"><span>${label}</span><div class="bar"><i style="width:${(v / max * 100).toFixed(1)}%"></i></div><output>${v.toFixed(digits)}</output></div>`).join(''));
@@ -320,20 +234,8 @@ footer .wrap{border-top:1px solid #2a3d48;padding-top:20px}
   bars('rag', [['Dense only', .859], ['BM25 only', .654], ['Hybrid (RRF)', .831], ['Hybrid + rerank', .905, 1]], 1, 2);
   bars('ece', [['Score average', .132], ['Bayes', .100], ['Dempster', .034, 1], ['Dempster + learned', .050]], .14, 3);
 
-  const skills = [
-    ['LLMs and speech', 'Hugging Face Transformers, vLLM, LoRA fine-tuning, knowledge distillation, quantization, speculative decoding, RAG, Qdrant, AI agents, text-to-speech, voice cloning'],
-    ['ML and data science', 'PyTorch, scikit-learn, pandas, NumPy, deep learning, NLP, computer vision'],
-    ['MLOps and infra', 'Docker, Kubernetes, CI/CD with GitHub Actions, FastAPI, Linux, Git, Redis, Prometheus, Grafana'],
-    ['Data and cloud', 'Snowflake, ClickHouse, AWS S3'],
-    ['Languages', 'Python, SQL, C/C++'],
-  ];
-  document.getElementById('skilllist').innerHTML = skills.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('');
-
   const h = [14,26,40,22,52,70,44,30,58,84,62,38,24,46,72,90,66,42,28,54,78,50,32,20,36,18,10];
-  document.getElementById('wave').innerHTML = h.map((v, i) => `<rect x="${24 + i * 5.4}" y="${232 - v / 2}" width="3.2" height="${v}" rx="1.6" opacity="${.55 + v / 200}"/>`).join('');
-
-  document.getElementById('yr').textContent = new Date().getFullYear();
+  document.getElementById('wave').innerHTML = h.map((v, i) => `<rect x="${24 + i * 5.4}" y="${226 - v / 2}" width="3.2" height="${v}" rx="1.6" opacity="${.35 + v / 160}"/>`).join('');
+  document.getElementById('pins').innerHTML = [236, 256, 276, 296, 316, 336].map(x => `<rect x="${x}" y="142" width="6" height="16" rx="1"/><rect x="${x}" y="294" width="6" height="16" rx="1"/>`).join('');
 }
 </script>
-</body>
-</html>

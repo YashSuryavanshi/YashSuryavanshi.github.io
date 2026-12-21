@@ -1,0 +1,34 @@
+---
+layout: default
+---
+{% assign words = content | number_of_words %}
+<article class="post">
+  <header class="band panel">
+    <div class="wrap narrow">
+      <a class="back" href="{{ '/writing/' | relative_url }}">← All writing</a>
+      <h1>{{ page.title }}</h1>
+      {% if page.description %}<p class="dek">{{ page.description }}</p>{% endif %}
+      <div class="pmeta">
+        <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %B %Y' }}</time>
+        <span>{{ words | divided_by: 220 | plus: 1 }} min read</span>
+        {% for t in page.tags %}<span class="tag">{{ t }}</span>{% endfor %}
+      </div>
+    </div>
+  </header>
+
+  <div class="band">
+    <div class="wrap narrow prose">
+      {{ content }}
+    </div>
+  </div>
+
+  <div class="band panel">
+    <div class="wrap narrow pfoot">
+      <p>Written by {{ site.author }}, an AI/ML engineer working on voice assistants and LLM serving. If you'd like to discuss this, <a href="mailto:{{ site.email }}">email me</a> ({{ site.email }}) or find me on <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}">LinkedIn</a>.</p>
+      <div class="pnav">
+        {% if page.previous %}<a href="{{ page.previous.url | relative_url }}"><small>Previous</small>{{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+        {% if page.next %}<a class="r" href="{{ page.next.url | relative_url }}"><small>Next</small>{{ page.next.title }}</a>{% endif %}
+      </div>
+    </div>
+  </div>
+</article>

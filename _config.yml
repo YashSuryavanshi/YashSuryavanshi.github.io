@@ -1,0 +1,37 @@
+title: Yash Suryavanshi
+description: AI/ML engineer. Voice assistants on multimodal LLMs, LLM serving with vLLM, fine-tuning, retrieval and data infrastructure.
+author: Yash Suryavanshi
+url: https://yashsuryavanshi.github.io
+baseurl: ""
+lang: en
+
+github_username: YashSuryavanshi
+linkedin_username: suryavanshiyash
+email: suryavanshiyash2001@gmail.com
+
+# Articles live in _posts/ as YYYY-MM-DD-title.md and are served at /writing/title/
+permalink: /writing/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  math_engine: mathjax   # emits \( \) and \[ \]; rendered by KaTeX in the post layout
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - .gitignore

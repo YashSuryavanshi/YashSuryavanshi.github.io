@@ -1,0 +1,37 @@
+---
+layout: default
+title: Writing
+description: Articles by Yash Suryavanshi on LLM serving, speech models, retrieval and evaluation.
+---
+<header class="band panel">
+  <div class="wrap">
+    <h1>Writing</h1>
+    <p class="lead" style="margin:14px 0 0">Notes from building and serving models: what I measured, what worked, and what didn't. Also available as an <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a>.</p>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap">
+    {% if site.posts.size > 0 %}
+      {% assign by_year = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
+      {% for y in by_year %}
+      <h2 class="year">{{ y.name }}</h2>
+      <ul class="posts">
+        {% for post in y.items %}
+        <li><a href="{{ post.url | relative_url }}">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %b' }}</time>
+          <div>
+            <h3>{{ post.title }}</h3>
+            <p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 40 }}</p>
+            {% if post.tags.size > 0 %}<div class="tags" style="margin-top:10px">{% for t in post.tags %}<span>{{ t }}</span>{% endfor %}</div>{% endif %}
+          </div>
+          <span class="rt">{{ post.content | number_of_words | divided_by: 220 | plus: 1 }} min</span>
+        </a></li>
+        {% endfor %}
+      </ul>
+      {% endfor %}
+    {% else %}
+      <p class="empty">The first articles are on their way. Subscribe to the <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a> to get them when they're published.</p>
+    {% endif %}
+  </div>
+</section>
